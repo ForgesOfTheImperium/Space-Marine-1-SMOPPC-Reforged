@@ -1,0 +1,1 @@
+Windows GUI selection and updater fixtures passed locally. Linux tests use synthetic flat and framed archives, checksums, linked paths, GUI extraction and update fixtures. See GitHub Actions for platform results.

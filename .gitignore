@@ -1,0 +1,16 @@
+Current Build/
+Releases/
+TestResults/
+*.exe
+*.exe.config
+*.pdb
+*.zip
+*.oppc
+*.dds
+*.dmp
+*.dsav
+*.bin
+.vs/
+
+__pycache__/
+*.pyc

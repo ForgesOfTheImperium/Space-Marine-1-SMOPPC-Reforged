@@ -1,0 +1,25 @@
+name: Build and test
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install GUI test dependencies
+        run: sudo apt-get update && sudo apt-get install -y python3-tk xvfb
+      - name: Test both formats, GUI extraction and updater
+        run: xvfb-run -a python3 Linux/test_smoppc.py --gui -v
+      - name: Check launcher
+        run: sh Linux/launch.sh --version
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build GUI and CLI
+        shell: powershell
+        run: ./Source/Build.ps1
+      - name: Test checkbox and update behavior
+        shell: powershell
+        run: ./Source/Test.ps1
