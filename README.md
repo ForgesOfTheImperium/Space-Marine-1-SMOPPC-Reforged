@@ -1,8 +1,6 @@
-# Space Marine 1 - SMOPPC Reforged
+# Space-Marine-1-SMOPPC-Reforged
+Explore and extract the archives of Warhammer 40,000: Space Marine — Anniversary Edition (2011) and Master Crafted Edition (2025). A portable Windows & Linux modding companion with selective extraction, original folder recovery and in-app updates. Credits to Santos and Cope for original Tools.
 
-**One unpacker. Two editions. A clearer path into Space Marine modding.**
-
-A portable Windows and Linux archive explorer and extractor for **Warhammer 40,000: Space Marine — Anniversary Edition** (the original 2011 game, updated in 2021) and **Master Crafted Edition (2025)**.
 
 [Download the latest release](https://github.com/ForgesOfTheImperium/Space-Marine-1-SMOPPC-Reforged/releases/latest) · [Report an issue](https://github.com/ForgesOfTheImperium/Space-Marine-1-SMOPPC-Reforged/issues)
 
